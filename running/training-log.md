@@ -6,5 +6,6 @@
 |---|---|---|---|---|---|---|
 | 2026-11-17 | progresywny, bieżnia | 60 min | — | końcówka 7/10; RPE całości niepodane | 2026-11-18 rano: lekkie zmęczenie nóg, bez bólu i utykania | [Sesja](sessions/2026-11-17.md) |
 | 2026-11-19 | spokojny bieg i marsz, bieżnia | finał niepotwierdzony; cel 60 min; bieg 40 min według rekonstrukcji | — | końcówka biegu 3/10, duży zapas; RPE całości niepodane | podczas końcowego marszu dobre samopoczucie; późniejsza regeneracja niepodana | [Sesja](sessions/2026-11-19.md) |
+| 2026-11-21 | dłuższy spokojny bieg, bieżnia | 1:23:01; bieg 78:01 z rekonstrukcji | 12,04 km z zegarka w trybie bieżni | całość i końcówka około 4/10; zapas około 5 km według odczuć; bez bólu podczas biegu | późniejsza regeneracja niepodana | [Sesja](sessions/2026-11-21.md) |
 
 [Zasady dziennika](README.md)
