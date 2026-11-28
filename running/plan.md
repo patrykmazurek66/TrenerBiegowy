@@ -50,9 +50,32 @@ Plan pozostaje oddzielony od [wykonanych sesji](training-log.md). Poniższe tren
 - Jeżeli przy 8 km/h rozmowa przestaje być swobodna, zwalniamy. Bardzo lekki wysiłek nie wymaga przyspieszania.
 - Wykonanie: niepotwierdzone.
 
+## Dzisiejszy bieg — ustalenia z 2026-11-28
+- Kontekst (relacja użytkownika, niezapisana jako sesja): 2026-11-24 bieg 6 km w średnim tempie 5:39 min/km (ok. 10,6 km/h) po 2,5 km w średnim tempie 7:20 min/km; RPE, miejsce, tętno i regeneracja po tym biegu niepodane. Użytkownik deklaruje dobrą regenerację i dobre wypoczęcie dziś.
+- Zalecenie Garmina na dziś: 11,26 km (wskazówka algorytmu, nie potwierdzona zdolność).
+- Plan zaakceptowany w rozmowie 2026-11-28; wykonanie niepotwierdzone.
+
+### 2026-11-28 — dłuższy spokojny bieg
+| Etap | Czas | Prędkość | Cel odczuciowy |
+|---|---|---|---|
+| Marsz | 5 min | 6 km/h | RPE 1–2/10 |
+| Początek biegu | 10 min | 8 km/h | RPE 2–3/10 |
+| Spokojny bieg | 60 min | 9 km/h | RPE 3–4/10, swobodne pełne zdania |
+| Marsz | 5 min | 6 km/h | RPE 1–2/10 |
+
+- Czas całkowity planowany: 80 min.
+- Czas biegu planowany: 70 min, w tym 10 min początku i 60 min części głównej.
+- Dystans orientacyjny z obliczeń: ok. 11,3 km; nie zastępuje odczytu z zegarka ani bieżni.
+- Granice: nie przekraczamy 9 km/h i 78 min biegu (ostatnie wykonane wartości z 2026-11-21); bez szybkiej końcówki.
+- Zwolnienie do 8,5 km/h, jeśli RPE przekroczy 4 lub rozmowa przestaje być swobodna.
+- Skrócenie do ok. 60 min biegu przy ciężkich nogach w drugiej połowie; rezygnacja przy bólu.
+- Tętno: kontrola pomocnicza, nie cel. Strefa 3 z zegarka nie jest celem; granice stref i tętno maksymalne niepodane. Punkt odniesienia: średnio 147 bpm z 2026-11-21 (jedna sesja).
+- Wykonanie: niepotwierdzone.
+
 ## Dalszy plan
 - Szczegółowe czasy i prędkości na tydzień od 2026-11-23: do ustalenia po ocenie wykonania i regeneracji.
 - Docelowy układ dni pozostaje jak wyżej; nie zatwierdzamy automatycznie wcześniejszych roboczych rozpisek następnego tygodnia.
+- Propozycja czterotygodniowej progresji omawiana 2026-11-28 nie jest zatwierdzona ani zapisana jako plan.
 - RPE zapisujemy w skali 0–10. Oddzielamy wysiłek końcówki od RPE całej sesji.
 - Po biegach oceniamy wykonanie, oddech, odczucia nóg i późniejszą regenerację; nie zwiększamy automatycznie czasu ani prędkości.
 
@@ -61,5 +84,6 @@ Plan pozostaje oddzielony od [wykonanych sesji](training-log.md). Poniższe tren
 - 2026-11-18 — pierwotnie zaproponowano dzień regeneracyjny, zgodnie z historycznym zapisem w sesji 2026-11-17. Później użytkownik wybrał na dziś FBW z lekkimi nogami; pierwotna propozycja nie jest aktualnym planem i nie stanowi potwierdzenia wykonania spaceru.
 - 2026-11-18 — uzgodniono FBW w poniedziałek/środę/piątek, biegi we wtorek/czwartek/sobotę i niedzielę wolną.
 - 2026-11-18 — zatwierdzono na czwartek 35 min biegu w sesji 45 min oraz na sobotę 45 min wolniejszego biegu w sesji 55 min, warunkowo zależnie od regeneracji. Powód: uwzględnienie wcześniejszej historii biegania i wyraźniejsze rozdzielenie krótszego spokojnego biegu od dłuższego, bez dokładania drugiego akcentu.
+- 2026-11-28 — zaakceptowano na dziś long 80 min (70 min biegu, część główna 60 min przy 9 km/h). Powód: deklarowana dobra regeneracja i wypoczęcie, wcześniejszy bieg 78 min przy 9 km/h (2026-11-21, RPE ok. 4/10, bez bólu), zalecenie Garmina 11,26 km; plan nie przekracza ostatnio wykonanych wartości.
 
 [Zasady dziennika](README.md) · [Profil](profile.md)
