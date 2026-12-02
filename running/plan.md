@@ -51,7 +51,7 @@ Plan pozostaje oddzielony od [wykonanych sesji](training-log.md). Poniższe tren
 - Wykonanie: niepotwierdzone.
 
 ## Dzisiejszy bieg — ustalenia z 2026-11-28
-- Kontekst (relacja użytkownika, niezapisana jako sesja): 2026-11-24 bieg 6 km w średnim tempie 5:39 min/km (ok. 10,6 km/h) po 2,5 km w średnim tempie 7:20 min/km; RPE, miejsce, tętno i regeneracja po tym biegu niepodane. Użytkownik deklaruje dobrą regenerację i dobre wypoczęcie dziś.
+- Kontekst (relacja użytkownika, niezapisana jako sesja): 2026-11-24 bieg 6 km w średnim tempie 5:39 min/km (ok. 10,6 km/h) po 2,5 km w średnim tempie 7:20 min/km; RPE, miejsce, tętno i regeneracja po tym biegu niepodane. Użytkownik deklaruje dobrą regenerację i dobre wypoczcie dziś.
 - Zalecenie Garmina na dziś: 11,26 km (wskazówka algorytmu, nie potwierdzona zdolność).
 - Plan zaakceptowany w rozmowie 2026-11-28; wykonanie niepotwierdzone.
 
@@ -72,6 +72,29 @@ Plan pozostaje oddzielony od [wykonanych sesji](training-log.md). Poniższe tren
 - Tętno: kontrola pomocnicza, nie cel. Strefa 3 z zegarka nie jest celem; granice stref i tętno maksymalne niepodane. Punkt odniesienia: średnio 147 bpm z 2026-11-21 (jedna sesja).
 - Wykonanie: niepotwierdzone.
 
+## Bieżący tydzień — ustalenia z 2026-12-02
+- Wykonane (wg sesji i relacji): 2026-11-30 interwały, zapisane w [sesji](sessions/2026-11-30.md); 2026-12-01 FBW według relacji użytkownika (szczegóły niepodane).
+- Zmiana układu zatwierdzona 2026-12-02: long dziś (środa), spokojny bieg w piątek, w sobotę 2026-12-05 snowboard (wg użytkownika). Powody: sobotni snowboard i niechęć do longa dzień wcześniej; FBW było 2026-12-01.
+- Czwartek 2026-12-03: bez zaplanowanego biegu; ewentualne FBW z lżejszymi nogami — niezatwierdzone.
+- Piątek 2026-12-04: spokojny bieg; szczegóły niezatwierdzone, ustalimy po dzisiejszym longu i ocenie regeneracji.
+
+### 2026-12-02 — dłuższy spokojny bieg
+| Etap | Czas | Prędkość | Cel odczuciowy |
+|---|---|---|---|
+| Marsz | 5 min | 6 km/h | RPE 1–2/10 |
+| Początek biegu | 10 min | 9 km/h | RPE 2–3/10 |
+| Spokojny bieg | 60 min | 10 km/h | RPE 3–4/10, swobodne pełne zdania |
+| Marsz | 5 min | 6 km/h | RPE 1–2/10 |
+
+- Czas całkowity planowany: 80 min.
+- Czas biegu planowany: 70 min, w tym 10 min początku i 60 min części głównej.
+- Dystans orientacyjny z obliczeń: ok. 12,5 km (1,0 + 1,5 + 10,0 km); nie zastępuje odczytu z zegarka ani bieżni.
+- Granice: nie przekraczamy 10 km/h i 80 min biegu (wartości z 2026-11-28). Przedłużenie biegu do 80 min tylko jeśli po 60 min części głównej jest bardzo lekko; bez przyspieszania i bez szybkiej końcówki.
+- Zwolnienie do 9 km/h, jeśli RPE przekroczy 4 lub rozmowa przestaje być swobodna.
+- Skrócenie do ok. 60 min biegu przy ciężkich nogach w drugiej połowie; rezygnacja przy bólu lub utykaniu.
+- Prędkości są propozycją startową do weryfikacji odczuciami, nie potwierdzonymi strefami. 10 km/h traktujemy jako roboczą bazę po jednej sesji (2026-11-28), nie pewny limit.
+- Wykonanie: niepotwierdzone.
+
 ## Dalszy plan
 - Szczegółowe czasy i prędkości na tydzień od 2026-11-23: do ustalenia po ocenie wykonania i regeneracji.
 - Docelowy układ dni pozostaje jak wyżej; nie zatwierdzamy automatycznie wcześniejszych roboczych rozpisek następnego tygodnia.
@@ -83,7 +106,8 @@ Plan pozostaje oddzielony od [wykonanych sesji](training-log.md). Poniższe tren
 - 2026-11-18 — zainicjowano dziennik i zapisano dotychczasowe ustalenia; na etapie inicjalizacji nie ustalono jeszcze szczegółowego planu kolejnych treningów.
 - 2026-11-18 — pierwotnie zaproponowano dzień regeneracyjny, zgodnie z historycznym zapisem w sesji 2026-11-17. Później użytkownik wybrał na dziś FBW z lekkimi nogami; pierwotna propozycja nie jest aktualnym planem i nie stanowi potwierdzenia wykonania spaceru.
 - 2026-11-18 — uzgodniono FBW w poniedziałek/środę/piątek, biegi we wtorek/czwartek/sobotę i niedzielę wolną.
-- 2026-11-18 — zatwierdzono na czwartek 35 min biegu w sesji 45 min oraz na sobotę 45 min wolniejszego biegu w sesji 55 min, warunkowo zależnie od regeneracji. Powód: uwzględnienie wcześniejszej historii biegania i wyraźniejsze rozdzielenie krótszego spokojnego biegu od dłuższego, bez dokładania drugiego akcentu.
-- 2026-11-28 — zaakceptowano na dziś long 80 min (70 min biegu, część główna 60 min przy 9 km/h). Powód: deklarowana dobra regeneracja i wypoczęcie, wcześniejszy bieg 78 min przy 9 km/h (2026-11-21, RPE ok. 4/10, bez bólu), zalecenie Garmina 11,26 km; plan nie przekracza ostatnio wykonanych wartości.
+- 2026-11-18 — zatwierdzono na czwartek 35 min biegu w sesji 45 min oraz na sobotę 45 min wolniejszego biegu w sesji 55 min, warunkowo zależnie od regeneracji. Powód: uwzględnienie wcześniejszej historii biegania i wyraźniejsze rozdzielenie krótszego spokojnego biegu od longa, bez dokładania drugiego akcentu.
+- 2026-11-28 — zaakceptowano na dziś long 80 min (70 min biegu, część główna 60 min przy 9 km/h). Powód: deklarowana dobra regeneracja i wypoczcie, wcześniejszy bieg 78 min przy 9 km/h (2026-11-21, RPE ok. 4/10, bez bólu), zalecenie Garmina 11,26 km; plan nie przekracza ostatnio wykonanych wartości.
+- 2026-12-02 — zatwierdzono korektę układu tygodnia (long środę, spokojny bieg w piątek, sobota snowboard) oraz long 80 min z częścią główną 60 min przy 10 km/h. Powód: bliżniejsza sobota ze snowboardem; sesja 2026-11-28 (10 km/h, 80 min biegu, RPE ok. 4/10, pełne zdania, bez bólu) jako robocza baza; poprzednia granica 9 km/h w planie 2026-11-28 była wcześniejsza niż faktyczne wykonanie. Wykonanie bieżących sesji — w sesjach i indeksie, nie w tym pliku.
 
 [Zasady dziennika](README.md) · [Profil](profile.md)
